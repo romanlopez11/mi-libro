@@ -1,4 +1,4 @@
 # Indice
 
-- Capitulo 1: Introoduccion
-- Capitulo 2: Estructura (borrador)
+- Capitulo I: Introduccion
+- Capitulo II: Estructura
